@@ -1,4 +1,4 @@
-# API Tasques — Laravel + Sanctum
+# API Tasques — Laravel.
 
 Projecte final del Mòdul 0613 – Desenvolupament web en entorn servidor.
 API REST desenvolupada amb Laravel i autenticació.
